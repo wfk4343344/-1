@@ -24,7 +24,7 @@ unicode-normalization = "0.1"
 
 # musl's own memory asks the system for every large block anew, a fifth of the time listening takes
 [target.'cfg(target_env = "musl")'.dependencies]
-mimalloc = { version = "0.1.52", default-features = false }
+mimalloc = { version = "3.7.3", default-features = false }
 
 [workspace]
 members = ["crates/editing", "crates/in-page", "crates/senses"]
